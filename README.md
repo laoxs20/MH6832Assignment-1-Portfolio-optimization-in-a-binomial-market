@@ -1,4 +1,4 @@
-# MH6832 Assignment 1 — Portfolio optimization in a binomial market
+# Portfolio control experiments
 
 Three reinforcement-learning experiments compare weekly portfolio choices on the same finite wealth grid. All prices and returns are synthetic.
 
@@ -13,8 +13,8 @@ $env:Path = (Join-Path 'C:\Program Files\R\R-4.3.1' 'bin') + ';' + $env:Path
 Clone the repository and enter its root:
 
 ```sh
-git clone https://github.com/laoxs20/MH6832Assignment-1-Portfolio-optimization-in-a-binomial-market.git mh6832-hw1
-cd mh6832-hw1
+git clone https://github.com/laoxs20/THis-is-a-homework-32.git
+cd THis-is-a-homework-32
 ```
 
 Alternatively, download the repository ZIP, extract it, and open a terminal in the folder containing this README and the three R scripts.
